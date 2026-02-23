@@ -1,0 +1,6 @@
+[2026-02-23 21:58:14] INVALID: "BadBook:OnlyAuthor" - MalformedBookEntryException: Line does not have 4 fields
+[2026-02-23 21:55:52] INVALID: ":Mark Allen Weiss:9780132576273:3" - MalformedBookEntryException: Title is empty
+[2026-02-23 21:56:32] INVALID: "Data Structures::9780132576273:3" - MalformedBookEntryException: Author is empty
+[2026-02-23 22:01:38] INVALID: "BadISBNBook:Author:12345:2" - InvalidISBNException: Invalid ISBN: 12345
+[2026-02-23 22:22:10] INVALID: "Data Structures:Mark Allen Weiss:9780132576273:3" - DuplicateISBNException: Duplicate ISBN found: 9780132576273
+[2026-02-23 22:27:00] INVALID: "Book:Author:111:0" - InvalidISBNException: Invalid ISBN: 111
